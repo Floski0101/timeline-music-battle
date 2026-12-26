@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Timeline Music Battle: 20.000 Songs für 2 bis 6 Teams. Spielt direkt im Browser.">
+<title>Timeline Music Battle</title>
+<link rel="stylesheet" href="style.css?v=20000">
+<meta name="referrer" content="no-referrer">
+<script defer src="qrcode.js"></script>
+<script defer src="catalog.js"></script>
+<script defer src="hits.js?v=20000"></script><script defer src="audio.js"></script><script defer src="script.js?v=20000"></script>
+</head>
+<body>
+<header class="shell"><button id="home" class="brand" type="button" aria-label="Zur Startseite"><span class="logo" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M4 19v5m7-13v21m7-27v32m7-23v14m7-19v24m7-16v8"/></svg></span><span>TIMELINE<span class="brand-sub">MUSIC BATTLE</span></span></button><button class="help" type="button" id="help"><span>?</span> Spielregeln</button></header>
+<main id="app" class="shell"></main>
+<footer class="shell">TIMELINE MUSIC BATTLE <span>2–6 Teams · Ein gemeinsamer Bildschirm</span></footer>
+<dialog id="leave"><form method="dialog"><h2>Spiel verlassen?</h2><p>Der Spielfortschritt dieser Partie geht verloren.</p><div class="actions"><button value="cancel" class="ghost" autofocus>Weiterspielen</button><button class="primary" value="leave">Spiel verlassen</button></div></form></dialog>
+<dialog id="instructions" aria-labelledby="rules-title">
+<form method="dialog">
+  <h2 id="rules-title">So spielt ihr</h2>
+  <ol>
+    <li>Bildet zwei bis sechs Teams. Jedes startet mit zwei offenen Karten.</li>
+    <li>Nur der DJ scannt den QR-Code mit der Handykamera und spielt den passenden Song in Spotify ab. Haltet das Handy verdeckt. Mit eigenen Audiodateien drückt ihr direkt im Spiel auf Play.</li>
+    <li>Wählt die Lücke für das erste Veröffentlichungsjahr dieser Aufnahme. Bei gleichen Jahren gelten beide Seiten. Bestätigt euren Tipp.</li>
+    <li>Richtig einsortiert? Behaltet die Karte. Sonst verfällt sie. Gebt danach an das nächste Team weiter.</li>
+    <li>Das erste Team mit zehn Karten gewinnt. Ist der Stapel vorher leer, endet die Partie ohne Sieger.</li>
+  </ol><p>Für alle 20.000 Songs wählt ihr „Schwer“, „Alle Genres“ und „1900–2026“. Das Jahr bezieht sich auf die Aufnahme und kann vom späteren Single- oder Albumdatum abweichen.</p>
+  <button class="primary" autofocus>Verstanden</button>
+</form>
+</dialog>
+<dialog id="dj" aria-labelledby="dj-title">
+<form method="dialog">
+  <h2 id="dj-title">Nur für den DJ</h2>
+  <p>Scanne den Code mit der Handykamera. Öffne den Titel oder wähle den passenden Suchtreffer in Spotify. Starte die Musik auf dem Handy.</p>
+  <div id="qr"></div>
+  <details id="private">
+    <summary>Titel und Link zeigen · nur für den DJ</summary>
+    <div id="dj-track" class="dj-track"></div>
+    <a class="ghost" id="open-song" target="_blank" rel="noopener noreferrer">In Spotify öffnen</a>
+  </details>
+  <div class="actions">
+    <button class="ghost" value="cancel" autofocus>Zurück</button>
+    <button class="primary" value="played">Song läuft ✓</button>
+  </div>
+  <button class="skip" value="skip">Nicht verfügbar? Anderen Song ziehen</button>
+</form>
+</dialog>
+</body></html>
+

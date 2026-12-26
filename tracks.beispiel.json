@@ -1,0 +1,242 @@
+[
+  {
+    "artist": "Queen",
+    "title": "We Will Rock You",
+    "year": 1977,
+    "file": "01.mp3"
+  },
+  {
+    "artist": "Bee Gees",
+    "title": "Stayin' Alive",
+    "year": 1977,
+    "file": "02.mp3"
+  },
+  {
+    "artist": "Donna Summer",
+    "title": "I Feel Love",
+    "year": 1977,
+    "file": "03.mp3"
+  },
+  {
+    "artist": "Village People",
+    "title": "Y.M.C.A.",
+    "year": 1978,
+    "file": "04.mp3"
+  },
+  {
+    "artist": "Boney M.",
+    "title": "Rasputin",
+    "year": 1978,
+    "file": "05.mp3"
+  },
+  {
+    "artist": "Earth, Wind & Fire",
+    "title": "September",
+    "year": 1978,
+    "file": "06.mp3"
+  },
+  {
+    "artist": "Gloria Gaynor",
+    "title": "I Will Survive",
+    "year": 1978,
+    "file": "07.mp3"
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Another Brick in the Wall, Pt. 2",
+    "year": 1979,
+    "file": "08.mp3"
+  },
+  {
+    "artist": "AC/DC",
+    "title": "Highway to Hell",
+    "year": 1979,
+    "file": "09.mp3"
+  },
+  {
+    "artist": "The Sugarhill Gang",
+    "title": "Rapper's Delight",
+    "year": 1979,
+    "file": "10.mp3"
+  },
+  {
+    "artist": "AC/DC",
+    "title": "Back in Black",
+    "year": 1980,
+    "file": "11.mp3"
+  },
+  {
+    "artist": "Queen",
+    "title": "Another One Bites the Dust",
+    "year": 1980,
+    "file": "12.mp3"
+  },
+  {
+    "artist": "Journey",
+    "title": "Don't Stop Believin'",
+    "year": 1981,
+    "file": "13.mp3"
+  },
+  {
+    "artist": "Soft Cell",
+    "title": "Tainted Love",
+    "year": 1981,
+    "file": "14.mp3"
+  },
+  {
+    "artist": "Falco",
+    "title": "Der Kommissar",
+    "year": 1981,
+    "file": "15.mp3"
+  },
+  {
+    "artist": "Peter Schilling",
+    "title": "Major Tom (Völlig losgelöst)",
+    "year": 1982,
+    "file": "16.mp3"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Billie Jean",
+    "year": 1982,
+    "file": "17.mp3"
+  },
+  {
+    "artist": "Toto",
+    "title": "Africa",
+    "year": 1982,
+    "file": "18.mp3"
+  },
+  {
+    "artist": "Survivor",
+    "title": "Eye of the Tiger",
+    "year": 1982,
+    "file": "19.mp3"
+  },
+  {
+    "artist": "Grandmaster Flash & The Furious Five",
+    "title": "The Message",
+    "year": 1982,
+    "file": "20.mp3"
+  },
+  {
+    "artist": "Nena",
+    "title": "99 Luftballons",
+    "year": 1983,
+    "file": "21.mp3"
+  },
+  {
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams (Are Made of This)",
+    "year": 1983,
+    "file": "22.mp3"
+  },
+  {
+    "artist": "The Police",
+    "title": "Every Breath You Take",
+    "year": 1983,
+    "file": "23.mp3"
+  },
+  {
+    "artist": "Bonnie Tyler",
+    "title": "Total Eclipse of the Heart",
+    "year": 1983,
+    "file": "24.mp3"
+  },
+  {
+    "artist": "Wham!",
+    "title": "Last Christmas",
+    "year": 1984,
+    "file": "25.mp3"
+  },
+  {
+    "artist": "Bruce Springsteen",
+    "title": "Born in the U.S.A.",
+    "year": 1984,
+    "file": "26.mp3"
+  },
+  {
+    "artist": "Prince",
+    "title": "Purple Rain",
+    "year": 1984,
+    "file": "27.mp3"
+  },
+  {
+    "artist": "Herbert Grönemeyer",
+    "title": "Männer",
+    "year": 1984,
+    "file": "28.mp3"
+  },
+  {
+    "artist": "Bryan Adams",
+    "title": "Summer of '69",
+    "year": 1984,
+    "file": "29.mp3"
+  },
+  {
+    "artist": "Falco",
+    "title": "Rock Me Amadeus",
+    "year": 1985,
+    "file": "30.mp3"
+  },
+  {
+    "artist": "Modern Talking",
+    "title": "Cheri Cheri Lady",
+    "year": 1985,
+    "file": "31.mp3"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "Livin' on a Prayer",
+    "year": 1986,
+    "file": "32.mp3"
+  },
+  {
+    "artist": "Europe",
+    "title": "The Final Countdown",
+    "year": 1986,
+    "file": "33.mp3"
+  },
+  {
+    "artist": "Run-D.M.C.",
+    "title": "Walk This Way",
+    "year": 1986,
+    "file": "34.mp3"
+  },
+  {
+    "artist": "Rick Astley",
+    "title": "Never Gonna Give You Up",
+    "year": 1987,
+    "file": "35.mp3"
+  },
+  {
+    "artist": "Guns N' Roses",
+    "title": "Sweet Child O' Mine",
+    "year": 1987,
+    "file": "36.mp3"
+  },
+  {
+    "artist": "Whitney Houston",
+    "title": "I Wanna Dance with Somebody",
+    "year": 1987,
+    "file": "37.mp3"
+  },
+  {
+    "artist": "Bobby McFerrin",
+    "title": "Don't Worry Be Happy",
+    "year": 1988,
+    "file": "38.mp3"
+  },
+  {
+    "artist": "N.W.A",
+    "title": "Straight Outta Compton",
+    "year": 1988,
+    "file": "39.mp3"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Like a Prayer",
+    "year": 1989,
+    "file": "40.mp3"
+  }
+]
